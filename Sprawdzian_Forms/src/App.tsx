@@ -178,7 +178,7 @@ function App() {
           <div className="mb-3">
 
             <label htmlFor="name" className="form-label">
-              Imię postaci:
+              Imię osoby:
             </label>
 
             <input
